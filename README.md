@@ -1,12 +1,5 @@
 # ACCORD by Beta Builders
 
-Standalone, offline DMS stakeholder negotiation learning simulator. Training scenarios are fictional and illustrative, not company policy. No API or external runtime service is required.
+Latest review build: V1.11. Offline learning simulator with fictional examples. Open `index.html` for the learner or `studio.html` for the authoring and metrics utility. Earlier source archives are retained in `versions/`.
 
-Historical review builds are preserved under `versions/` as their original HTML files and source ZIPs. Open the HTML in a browser; unpack the source ZIP only for development. The latest review build is V1.10. Historical builds are retained as originally issued; they are not final releases.
-
-Presentation and internal competition working materials are maintained separately in private storage.
-
-
-## Content authoring (review)
-
-Open `studio.html` separately. It generates structured prompts for an external approved AI tool, validates JSON and exports a standalone learner file after reviewer self-attestation. The fictional sample is illustrative, not SME-approved. One package per export; merge content to preserve contributions. No runtime AI, backend or authenticated approval. Download the current source archive for the schema, examples and tests. GitHub Pages deployment and LMS compatibility require validation.
+Learner: 15 lessons, role-specific guided scenarios, assessments, and a bounded rule-guided conversation coach with up to three follow-up objections. The coach does not call an AI model. Studio V1.1: structured prompts for a separately approved AI tool, contributed-content add/edit/remove and validation, reviewer self-attestation, new learner HTML export, and local aggregation of pseudonymous learner JSON exports with CSV download. Built-in curriculum changes require source maintenance. No central employee identity, backend, authenticated reviewer approval, automatic organisation-wide reporting or deployed LMS integration. No real employee or client data should be uploaded here. Fictional content requires SME review. Public hosting is for demonstration, not a production training data store.
